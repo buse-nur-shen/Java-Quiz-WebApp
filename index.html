@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+    <head>
+        <meta charset="utf-8" dir="ltr">
+        <title>Buse Nur Shen-3135928</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <h1>QUIZ</h1>        
+        </header>
+        <main>
+            <div class="app">
+                <div class="getName">
+                    <h1>Welcome to the Java Quiz!</h1>
+                    <br><br><br>
+                    <p>Hello and welcome! In this Java quiz, you'll have the chance to test your knowledge with five questions related to the Java programming language. There's no time limit, so take your time to read each question carefully and choose the best answer.</p>
+                    <br><br><br>
+                    <p>Are you ready? Let's get started and see how well you know Java! Good luck!</p>
+                    <br><br><br>
+                    <label for="username">Enter your name:</label>
+                    <input type="text" id="username" placeholder="Your name">
+                    <button id="start-btn">Start Quiz</button>
+                </div>
+                <div class="conteiner">
+                    <h1>Quiz</h1>
+                    <div class="name">
+                        <label for="username">Enter your name:</label>
+                        <input type="text" id="username" placeholder="Your name">
+                        <button id="start-btn">Start Quiz</button>
+                    </div>
+                    <div class="quiz">
+                        <h2 id="question">Question goes here</h2>
+                        <div id="answer-buttons">
+                            <button class="btn">Answer 1</button>
+                            <button class="btn">Answer 2</button>
+                            <button class="btn">Answer 3</button>
+                            <button class="btn">Answer 4</button>
+                        </div>
+                        <div id="open-question" style="display: none;">
+                            <textarea id="open-answer" placeholder="Type your answer here..."></textarea>
+                        </div>
+                        <div id="dropdown-question" style="display: none;">
+                            <select id="dropdown-answer">
+                                <option value=""  disabled selected>Select an option</option>
+                                <option value="option1">Option 1</option>
+                                <option value="option2">Option 2</option>
+                                <option value="option3">Option 3</option>
+                                <option value="option4">Option 4</option>
+                            </select>
+                        </div>
+                        <button id="next-btn">Next</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <footer>
+            <p id="gridOne">&copy; 2024 QuizMedia</p>
+            <p id="gridTwo">
+                Buse Nur Shen 
+                <br>
+                3135928
+                <br>
+                <a href="mailto:busenur.shen@student.griffith.ie">busenur.shen@student.griffith.ie</a>
+            </p>
+        </footer>
+        <script src="script.js"></script>
+    </body>
+</html>
